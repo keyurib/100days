@@ -52,6 +52,23 @@
       "accent": "#ff385c",
       "thumb": "thumbs/locale.jpg",
       "url": "https://locale.keyurib.workers.dev"
+    },
+    {
+      "day": 6,
+      "slug": "obsidian-capital",
+      "title": "Obsidian Capital",
+      "tagline": "AI portfolio intelligence in deep-space dark",
+      "description": "A premium dark stock portfolio dashboard with mono-chart visualizations and an AI analyst orb that streams answers computed from the same data model that drives the charts. Mock market data, seeded so every reload shows the same market.",
+      "date": "2026-11-28",
+      "tags": [
+        "React",
+        "Vite",
+        "GSAP",
+        "Tailwind"
+      ],
+      "accent": "#34d399",
+      "thumb": "thumbs/obsidian-capital.jpg",
+      "url": "https://obsidian-capital.keyurib.workers.dev"
     }
   ]
 }
