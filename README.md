@@ -46,4 +46,5 @@ npx wrangler deploy   # publish
 | 2 | SkyFall | https://skyfall.keyurib.workers.dev |
 | 3 | Locale | https://locale.keyurib.workers.dev |
 | 6 | Obsidian Capital | https://obsidian-capital.keyurib.workers.dev |
+| 7 | Nothing Found | https://nothing-found.keyurib.workers.dev |
 | 8 | Presence | https://presence.keyurib.workers.dev |

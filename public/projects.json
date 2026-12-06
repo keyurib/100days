@@ -71,6 +71,22 @@
       "url": "https://obsidian-capital.keyurib.workers.dev"
     },
     {
+      "day": 7,
+      "slug": "nothing-found",
+      "title": "Nothing Found",
+      "tagline": "A 404 page where the zero is a living void",
+      "description": "An interactive 404 for something that doesn't exist. The numerals are 22,000 particles that scatter from your cursor, ripple on click and swirl when held, while the middle zero is a void with an eye that watches you. Search for anything and it swallows your query.",
+      "date": "2026-12-06",
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "GLSL"
+      ],
+      "accent": "#20b8cd",
+      "thumb": "thumbs/nothing-found.jpg",
+      "url": "https://nothing-found.keyurib.workers.dev"
+    },
+    {
       "day": 8,
       "slug": "presence",
       "title": "Presence",
