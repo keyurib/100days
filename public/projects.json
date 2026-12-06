@@ -69,6 +69,22 @@
       "accent": "#34d399",
       "thumb": "thumbs/obsidian-capital.jpg",
       "url": "https://obsidian-capital.keyurib.workers.dev"
+    },
+    {
+      "day": 8,
+      "slug": "presence",
+      "title": "Presence",
+      "tagline": "An AI conversation with a living presence",
+      "description": "A rethink of the AI chat interface: no bubbles, just a Thinking Orb that visibly moves through waiting, thinking and responding while the reply streams in beside it. Includes conversation history. Replies are scripted, no model is called.",
+      "date": "2026-12-06",
+      "tags": [
+        "React",
+        "Thinking Orbs",
+        "esbuild"
+      ],
+      "accent": "#ffd7a3",
+      "thumb": "thumbs/presence.jpg",
+      "url": "https://presence.keyurib.workers.dev"
     }
   ]
 }
